@@ -10,4 +10,4 @@ Through Forgotten realms are wandering various troops of several heros trying to
 * 445742  Kurčík, Lukáš
 
 ## UML Diagrams
-TODO
+[See link](https://github.com/GreenManSK/PA165-D-D-Troops/wiki/Diagrams)
